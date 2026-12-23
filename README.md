@@ -5,4 +5,4 @@ Test builds of the Front Benchers Android app. This is not a store release, and 
 Download the APK from [Releases](../../releases/latest).
 
 - Android 7.0 or newer, 64-bit ARM phones only
-- Signed with a debug key, for testing only
+- For testing only. Shield and Scroll Control are not in this version
